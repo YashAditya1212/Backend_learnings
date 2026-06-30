@@ -5,10 +5,10 @@ import express from 'express'
 const app=express();
 const port=3000;
 
-app.get("/jokes", (req,res)=>{
+app.get("/api/jokes", (req,res)=>{
     const jokes=[{"joke1":"hello"}, {"jokje2":"hi"}];
     res.send(jokes);
-})
+});
 app.listen(port, () => {
   console.log(`Example app listening on port ${port}`)
 })
